@@ -1,0 +1,2266 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="RPT Takip" />
+  <meta name="theme-color" content="#0f1115" />
+  <title>RPT Takip — 3 Günlük Antrenman & Hesaplayıcı</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAIPElEQVR4nO3de2xTVRwH8HNLE8FsYGBP16EC61g2yMbDV/xHIpKoMWFoxiby8IUPjIICERIJMURJnAkSAiZE/1AZhD2CaAzxRYyBzDmYbAtsQ4yywQbBOFlogbn6R8m1Lf1193HuOffcfj/pH2u703vu73w55663t2hZeXcygGT8kUhEdh/ApXyyOwDuhXAACeEAEsIBJIQDSAgHkBAOICEcQEI4gIRwAAnhAJKfMZxbgeT8sjvAivZ0y+6Ce/XUBCVuXZuUO1n8VhEIC8QHRWg4kAkuhKVERDhSZ0LuzOlyckvneDiS7h4CYYH4SmqTcpwKR1Fd4s70VCMTHAgrrFPhSNgBxII7ARXmHw7EQiRHq835HVIkQ7CECt+84tihTeQ3cwRjetaNWIjlRPG5zRxIhlyxNQ9ymj/4hAPJcAPu+dAm5hTafIlgXY/+c3d1kc1XA5s4DofdmQPJcJvYUYgdHQu4HXMgGe7BayxshUMPJpLhNvqI2Jk8rIfD5pQFwlgeKQ7LCqYNd7I/LhbDgQVFCTYXFyvhwIKiIgujZmtZwbThfnbGCJcmAMl0OHC0oRzLRx5+65et4HoXFZkZNSwrQNImZgeM/3Zw7+noD92LpznTH3CKhbHDzAEkhANICAeQTIQDBxxK00dNH8dRYeYAEsIBJL+Ft7I4vvtVbHiKS1tdDiziBkdQ5syBZBghsUrSwoFkGCerVnLCgWSYJaViEsKBZFgjvm74awVI1r5qEmfrZeFVeUOvg5kDSAgHkCx9EgyriixCVxXMHEBDOICEcAAJ4QASwgEkCeHoqpoqfqMeIL5ucmYO5MMsKRWTtqwgH8bJqpXMYw7kwwiJVZJ84q2ragqvlwIzcOIN7EE4gCT50+cghQKfPgeXQziAhHAACeEAEj4JlpbwSTCwCeEAEsIBJIQDSKpd8bbnRWmb5qVml+weMC+eePNAMphKe6FOONSp6egU2RdFwqFINU1QYY9UCIcKdbTC9fulQjhAEoQDSAgHkBAOICEcQEI4gIRwAAnhAJI/EjF9Fs1CEzs0kRsTS3AlzW4XMweQFAhHpHqn7C44wv37pUA4mAp1NEuJPVIjHEyRahqkyr4oEw6mTk1TU2gv/LI7YI5ClfUAlWYOEAzhABLCASSEA0gIB5BUu6gJ+MC5FbAH4QASwgEkhANICAeQ8J1gacnYCCp24s2s9pNdTm9iRkmx05uQxcvLioBkCNuKFJ4Nh8gx82o+vPnF+B3CR6v9ZFeZOutL+n4xvvhkyN2uczwYDuAFJ974UqUyOPEG9iAcQEI4gIRwAAnhABLCASSEA0gIB5A8GI6ykmBabdc5HgwHkzFO3ksG8/AnwcqmBztOdQvblpgNcYP/HVLMmKmXDMM8fuKtbHqR7C64E068gT0IB5AQDiAhHEBCOICEcADJm5cmQGrpe2kC8GIiHJ2LCqM/lDacdaYz4CB91PRxHBVmDiAhHEDyyFcw7Pr402BxScKDw8PDodCV8+f6OttPfP3lgdM9iSdpk7ZijIVCV/66dKnr1Mkfvj105Kcf9f/XqK7hYG5evvFerVm1su14q5n9cBcfYxHjt85FgWiz0oazpho6f0vC7/dnZo4PFpcsfKLqo08+X7L8WSOtGGPjxt1aECic99DD77xXW7t9V2ZmZurfp0kvy41bzAFHwHirdFlWNE175vmXZpbPMtuwvGL25nffd6JL7ueRZSVWS/PR9WtWaT5fVlZ2Vc3SyicX60/NX/DIibZjKVoxxsaOHVc6Y+aadRvzby+IPlVeMbti9tzjrS3Vix6LbZKRkfnFocP63R0f1jbs28N9dyTymZ2iOiv1laVX9mRJLxERFvl35OLAwI5ttRcvDOgPFwQKU7diERYOhVp/bv5g65bYZ8or5hjZqDtvpQ290Q52VgZMNfT4shIZGRno79fvhsNhgw3P/NYTe3fChNs49koVtsJR2tjLqx8O0Xy+vPz//774/cxpgw2nTI37CNng4N8ceyWSnTGyEg59ZXEzzefLzsl95bU3srJzoo9cv37tQMP+URveMnbsrDl3r163IfbBtmO/ONJLgSyMmsUD0s7KQDSSpY29bsvK3Hvu+/5I4rsLQ0OXN29cf2GgP2kTqlXUibZjx1tbeHZRFH3asDZGHI453L+4nP3zjxeW1bS2NFto2/5r29tvvcm9SwLYHxfr4XDbhJFC4eQ7tu3cHSicbPD3r4bD58/1Hf7um00b1r7+8nP/DA462j2nWR4pW+9zuHNxaWk+un71qoyMzAfnL3h19Vq/388Yy87J3bRl68rlT42MjKRoJbanDrK5oERx+1PWbYvL0NDlg031u3du1x+ZOi346OMLJXZJGF5jYTccscF0Wz4YY431+wb6z+t3a5auGDNmjMT+CBA7Cjanc3Mn3pLeOisL4nsm5Y3ABDceH75+bX/dZ/qjuXn58+YvGLWV1e1K2fG4W3wyCmy+Gp9lJT4ffVxek5evDjbFHlEuXrJM0zSJ/XFObOVjR8Qybsccrs3H1XC4qX6vfveuKdPuvf8Bif1xCPdkMMZ8HCe1jvh8lDb2CZtPEyQ821i/NxwK6c9WP73CSCv72xVzi5Za70NHZQGvV9YyJkyyG7B4ZfHTRgenFENSjlabfziiEBGnCaiwU+FgN/WeISKcCCusg+GIunlPGFJiifhKahnjnQ0HY6ysKdUfLx0LERSS3NKJCIcu9a6CQcL+OQkNhw4psUD8FCsnHLEQlBTkrrnywwGuZe2rJiEtePzSBLAD4QASwgEkhANICAeQEA4gIRxAQjiAhHAACeEAEsIBpP8A1oao/FRML3UAAAAASUVORK5CYII=" />
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #171b22;
+      --surface-2: #1f2530;
+      --surface-3: #28303e;
+      --border: #2a313f;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --green: #10b981;
+      --green-soft: rgba(16, 185, 129, 0.14);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --red: #f43f5e;
+      --red-soft: rgba(244, 63, 94, 0.14);
+      --radius: 16px;
+      --radius-sm: 12px;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      padding-top: calc(var(--safe-top) + 12px);
+      padding-bottom: calc(var(--safe-bottom) + 138px);
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .container {
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 0 14px;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(145deg, #1d2635, #12161e);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      flex-shrink: 0;
+    }
+
+    .brand-icon span {
+      display: block;
+      height: 3.5px;
+      border-radius: 2px;
+    }
+    .brand-icon span:nth-child(1) { width: 20px; background: var(--accent); }
+    .brand-icon span:nth-child(2) { width: 14px; background: var(--green); }
+    .brand-icon span:nth-child(3) { width: 8px; background: #e2e8f0; }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .date-pill {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Banner */
+    .tip-banner {
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      color: #bae6fd;
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 12.5px;
+      line-height: 1.45;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .tip-banner button {
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: #e0f2fe;
+      border-radius: 8px;
+      padding: 4px 8px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .lift-title {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .lift-meta {
+      margin: 3px 0 0;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      justify-content: flex-end;
+    }
+
+    .badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+
+    .badge-blue { background: var(--accent-soft); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.25); }
+    .badge-green { background: var(--green-soft); color: #6ee7b7; border-color: rgba(16, 185, 129, 0.25); }
+    .badge-amber { background: var(--amber-soft); color: #fcd34d; border-color: rgba(245, 158, 11, 0.25); }
+    .badge-red { background: var(--red-soft); color: #fda4af; border-color: rgba(244, 63, 94, 0.25); }
+    .badge-muted { background: var(--surface-2); color: var(--text-muted); border-color: var(--border); }
+
+    /* Top weight input row */
+    .weight-control {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+
+    .weight-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .stepper {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .step-btn {
+      min-width: 48px;
+      height: 44px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-3);
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+    }
+
+    .step-btn:active {
+      transform: scale(0.96);
+      background: #334155;
+    }
+
+    .weight-input-wrap {
+      flex: 1;
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .weight-input {
+      width: 100%;
+      height: 44px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      font-size: 20px;
+      font-weight: 700;
+      text-align: center;
+      padding: 0 34px 0 10px;
+      outline: none;
+    }
+
+    .weight-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.18);
+    }
+
+    .weight-unit {
+      position: absolute;
+      right: 11px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-dim);
+      pointer-events: none;
+    }
+
+    /* Collapsible Warmup */
+    .warmup-toggle {
+      width: 100%;
+      background: transparent;
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      color: var(--text-muted);
+      padding: 8px 11px;
+      font-size: 12.5px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      margin-bottom: 8px;
+    }
+
+    .warmup-toggle span.arrow {
+      transition: transform 0.2s ease;
+    }
+    .warmup-toggle.open span.arrow {
+      transform: rotate(180deg);
+    }
+
+    .warmup-box {
+      background: rgba(15, 17, 21, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 10px;
+      margin-bottom: 10px;
+      display: none;
+    }
+
+    .warmup-box.open {
+      display: block;
+    }
+
+    .warmup-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 0;
+      border-bottom: 1px solid rgba(42, 49, 63, 0.65);
+      gap: 8px;
+      font-size: 12.5px;
+    }
+
+    .warmup-row:last-child {
+      border-bottom: none;
+    }
+
+    .warmup-left {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .warmup-main {
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+
+    .warmup-sub {
+      font-size: 11px;
+      color: var(--text-dim);
+    }
+
+    .plate-pill {
+      font-size: 11px;
+      color: #cbd5e1;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 3px 7px;
+      text-align: right;
+      line-height: 1.3;
+      max-width: 52%;
+    }
+
+    /* Work sets */
+    .set-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .set-row {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 11px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .set-row.top-set {
+      border-color: rgba(56, 189, 248, 0.42);
+      background: linear-gradient(180deg, rgba(56, 189, 248, 0.08), rgba(31, 37, 48, 0.95));
+    }
+
+    .set-row-top {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .set-name {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .set-row:not(.top-set) .set-name {
+      color: var(--text-muted);
+    }
+
+    .set-weight {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .set-target {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .set-plates {
+      margin-top: 3px;
+      font-size: 11.5px;
+      color: var(--text-dim);
+    }
+
+    .rep-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .rep-box label {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .rep-input-wrap {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .rep-mini-btn {
+      width: 30px;
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-3);
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .rep-input {
+      width: 44px;
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 700;
+      text-align: center;
+      outline: none;
+    }
+
+    .rep-input:focus {
+      border-color: var(--accent);
+    }
+
+    /* Timer shortcut inside card */
+    .rest-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 9px;
+      gap: 8px;
+    }
+
+    .chip-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      border-radius: 999px;
+      padding: 6px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .chip-btn:active {
+      transform: scale(0.97);
+      background: var(--surface-3);
+    }
+
+    /* Status recommendation box */
+    .status-box {
+      margin-top: 10px;
+      border-radius: 10px;
+      padding: 10px 11px;
+      font-size: 12.5px;
+      line-height: 1.4;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border: 1px solid transparent;
+    }
+
+    .status-green { background: var(--green-soft); border-color: rgba(16, 185, 129, 0.3); color: #a7f3d0; }
+    .status-amber { background: var(--amber-soft); border-color: rgba(245, 158, 11, 0.3); color: #fde68a; }
+    .status-red { background: var(--red-soft); border-color: rgba(244, 63, 94, 0.35); color: #fecdd3; }
+    .status-neutral { background: var(--surface-2); border-color: var(--border); color: var(--text-muted); }
+
+    .apply-btn {
+      background: var(--green);
+      color: #052e16;
+      border: none;
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .apply-btn.red {
+      background: var(--red);
+      color: #fff1f2;
+    }
+
+    /* Accessories */
+    .section-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-dim);
+      margin: 16px 2px 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .acc-item {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .acc-item:first-child { padding-top: 2px; }
+    .acc-item:last-child { border-bottom: none; padding-bottom: 2px; }
+
+    .acc-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .acc-name {
+      font-size: 14.5px;
+      font-weight: 650;
+      color: var(--text);
+    }
+
+    .acc-note {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      line-height: 1.35;
+    }
+
+    .acc-inputs {
+      display: grid;
+      grid-template-columns: 1fr 1fr auto;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .mini-field {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      color: var(--text);
+      padding: 8px 10px;
+      font-size: 13px;
+      width: 100%;
+      outline: none;
+    }
+    .mini-field:focus {
+      border-color: var(--accent);
+    }
+
+    /* Primary CTA */
+    .btn-primary {
+      width: 100%;
+      height: 50px;
+      border: none;
+      border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, #0ea5e9, #2563eb);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 6px 20px rgba(14, 165, 233, 0.25);
+      margin-top: 6px;
+    }
+    .btn-primary:active { transform: scale(0.985); }
+
+    .btn-secondary {
+      width: 100%;
+      min-height: 44px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+    }
+    .btn-secondary:active { background: var(--surface-3); }
+
+    .btn-danger {
+      background: var(--red-soft);
+      border-color: rgba(244, 63, 94, 0.35);
+      color: #fda4af;
+    }
+
+    .btn-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    /* History summary grid */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .summary-tile {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+    }
+
+    .summary-tile .s-name {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .summary-tile .s-val {
+      font-size: 20px;
+      font-weight: 800;
+      margin: 4px 0 2px;
+    }
+
+    .summary-tile .s-sub {
+      font-size: 11px;
+      color: var(--text-dim);
+      margin-bottom: 6px;
+    }
+
+    .trend-svg {
+      width: 100%;
+      height: 30px;
+      display: block;
+      margin-top: 4px;
+    }
+
+    .log-entry {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 12.5px;
+    }
+    .log-entry:last-child { border-bottom: none; }
+
+    .log-date {
+      font-size: 11px;
+      color: var(--text-dim);
+      margin-bottom: 3px;
+    }
+
+    .log-lines {
+      color: #e2e8f0;
+      line-height: 1.45;
+    }
+
+    .del-log-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-dim);
+      border-radius: 8px;
+      padding: 4px 8px;
+      font-size: 11px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    /* Settings & Rules */
+    .setting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 13.5px;
+    }
+    .setting-row:last-child { border-bottom: none; }
+    .setting-desc {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .select-mini {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 9px;
+      padding: 7px 10px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .toggle {
+      position: relative;
+      width: 46px;
+      height: 27px;
+      flex-shrink: 0;
+    }
+    .toggle input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+    .slider {
+      position: absolute;
+      inset: 0;
+      background: var(--surface-3);
+      border-radius: 999px;
+      transition: 0.2s;
+      cursor: pointer;
+      border: 1px solid var(--border);
+    }
+    .slider:before {
+      content: "";
+      position: absolute;
+      height: 21px;
+      width: 21px;
+      left: 2px;
+      top: 2px;
+      background: #e2e8f0;
+      border-radius: 50%;
+      transition: 0.2s;
+    }
+    .toggle input:checked + .slider {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+    .toggle input:checked + .slider:before {
+      transform: translateX(19px);
+      background: #0b1120;
+    }
+
+    .rule-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: #cbd5e1;
+    }
+    .rule-list li { margin-bottom: 7px; }
+    .rule-list strong { color: var(--text); }
+
+    /* Floating Rest Timer Bar */
+    .timer-bar {
+      position: fixed;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: calc(var(--safe-bottom) + 68px);
+      width: calc(100% - 20px);
+      max-width: 532px;
+      background: rgba(23, 27, 34, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      z-index: 40;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .timer-bar.running {
+      border-color: rgba(56, 189, 248, 0.5);
+    }
+    .timer-bar.done {
+      border-color: rgba(16, 185, 129, 0.7);
+      background: rgba(6, 78, 59, 0.92);
+    }
+
+    .timer-display {
+      font-size: 19px;
+      font-weight: 800;
+      min-width: 64px;
+      color: var(--text);
+    }
+
+    .timer-presets {
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .timer-presets::-webkit-scrollbar { display: none; }
+
+    .t-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      border-radius: 8px;
+      padding: 6px 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .t-btn.active {
+      background: var(--accent-soft);
+      color: #7dd3fc;
+      border-color: rgba(56, 189, 248, 0.4);
+    }
+    .t-btn.play {
+      background: var(--accent);
+      color: #082f49;
+      border-color: var(--accent);
+    }
+
+    /* Bottom Navigation */
+    .bottom-nav {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(15, 17, 21, 0.94);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-top: 1px solid var(--border);
+      padding: 6px 6px calc(var(--safe-bottom) + 6px);
+      z-index: 50;
+    }
+
+    .nav-inner {
+      max-width: 560px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4px;
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-dim);
+      padding: 7px 2px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      font-size: 10.5px;
+      font-weight: 600;
+    }
+
+    .nav-btn .nav-emoji {
+      font-size: 16px;
+      line-height: 1;
+      font-weight: 800;
+    }
+
+    .nav-btn.active {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    /* Modal for import/export fallback */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      z-index: 80;
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 14px;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal {
+      width: 100%;
+      max-width: 520px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      max-height: 80vh;
+      overflow-y: auto;
+    }
+    .modal h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+    }
+    .modal textarea {
+      width: 100%;
+      min-height: 140px;
+      background: var(--bg);
+      color: #e2e8f0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      margin-bottom: 10px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: calc(var(--safe-top) + 14px);
+      left: 50%;
+      transform: translateX(-50%) translateY(-20px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      background: #0f172a;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #f8fafc;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 90;
+      transition: transform 0.22s ease, opacity 0.22s ease, visibility 0.22s ease;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5);
+      white-space: nowrap;
+      max-width: 92vw;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .toast.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .empty-state {
+      text-align: center;
+      color: var(--text-dim);
+      font-size: 13px;
+      padding: 20px 10px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div id="toast" class="toast"></div>
+
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+        <div>
+          <h1>RPT Takip</h1>
+          <p id="header-sub">3 Günlük Program · Pzt–Çar–Cum</p>
+        </div>
+      </div>
+      <div class="date-pill tabular" id="today-pill">RPT</div>
+    </header>
+
+    <div id="sample-banner" class="tip-banner hidden">
+      <span><strong>Örnek başlangıç kiloları</strong> yüklü (DL 140 / OHP 60 / Bench 100 / Squat 120). Kendi ağırlıklarını gir; değişiklikler bu cihazda otomatik saklanır.</span>
+      <button type="button" onclick="dismissBanner()">Tamam</button>
+    </div>
+
+    <main id="app-content">
+      <div class="card" style="margin-top:8px;border-color:rgba(245,158,11,0.35);background:rgba(245,158,11,0.08);">
+        <h2 class="lift-title" style="color:#fde68a;margin-bottom:6px;">JavaScript çalışmıyor</h2>
+        <p style="margin:0;font-size:13px;line-height:1.5;color:#e2e8f0;">
+          Bu dosya iPhone <strong>Dosyalar önizlemesinde (Quick Look)</strong> açıldığı için etkileşimli ekran yüklenmiyor.
+          Uygulamayı kullanmak ve Ana Ekrana eklemek için dosyayı ücretsiz bir statik adrese
+          (<strong>GitHub Pages</strong>, <strong>Netlify Drop</strong> veya <strong>Cloudflare Pages</strong>) yükleyip
+          çıkan <code>https://</code> bağlantısını doğrudan <strong>Safari</strong>’de aç.
+        </p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Floating Rest Timer -->
+  <div id="timer-bar" class="timer-bar">
+    <div style="display:flex;align-items:center;gap:6px;">
+      <div id="timer-display" class="timer-display tabular">03:00</div>
+      <button id="timer-toggle" class="t-btn play" type="button" onclick="toggleTimer()">Başlat</button>
+    </div>
+    <div class="timer-presets">
+      <button class="t-btn" type="button" onclick="setTimer(60)">1d</button>
+      <button class="t-btn" type="button" onclick="setTimer(90)">90s</button>
+      <button class="t-btn" type="button" onclick="setTimer(120)">2d</button>
+      <button class="t-btn" type="button" onclick="setTimer(180)">3d</button>
+      <button class="t-btn" type="button" onclick="setTimer(240)">4d</button>
+      <button class="t-btn" type="button" onclick="setTimer(300)">5d</button>
+      <button class="t-btn" type="button" onclick="resetTimer()">↺</button>
+    </div>
+  </div>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav" aria-label="Menü">
+    <div class="nav-inner">
+      <button class="nav-btn active" data-tab="pzt" type="button" onclick="switchTab('pzt')">
+        <span class="nav-emoji">Pzt</span>
+        <span>DL / OHP</span>
+      </button>
+      <button class="nav-btn" data-tab="car" type="button" onclick="switchTab('car')">
+        <span class="nav-emoji">Çar</span>
+        <span>Bench</span>
+      </button>
+      <button class="nav-btn" data-tab="cum" type="button" onclick="switchTab('cum')">
+        <span class="nav-emoji">Cum</span>
+        <span>Squat</span>
+      </button>
+      <button class="nav-btn" data-tab="history" type="button" onclick="switchTab('history')">
+        <span class="nav-emoji">◷</span>
+        <span>Geçmiş</span>
+      </button>
+      <button class="nav-btn" data-tab="rules" type="button" onclick="switchTab('rules')">
+        <span class="nav-emoji">⚙</span>
+        <span>Kurallar</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- JSON Modal -->
+  <div id="json-modal" class="modal-backdrop" onclick="if(event.target===this) closeModal()">
+    <div class="modal">
+      <h3 id="modal-title">JSON Yedek</h3>
+      <p id="modal-desc" style="font-size:12px;color:var(--text-muted);margin:0 0 8px;"></p>
+      <textarea id="modal-textarea" spellcheck="false"></textarea>
+      <div class="btn-grid">
+        <button class="btn-secondary" type="button" onclick="closeModal()">Kapat</button>
+        <button id="modal-action" class="btn-secondary" style="background:var(--accent-soft);color:#7dd3fc;border-color:rgba(56,189,248,0.4);" type="button">Kopyala</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "rpt_takip_v2_state";
+
+    const PROGRAM = {
+      pzt: {
+        id: "pzt",
+        title: "Pazartesi — Deadlift & OHP",
+        short: "Pzt",
+        compounds: ["dl", "ohp"],
+        accessories: [
+          { id: "bb_row", name: "Barbell Row", target: "3×8–10 · 2–3 dk", note: "Bel pozisyonun bozulmadan bitir; gerekirse Chest-Supported / DB Row", isTime: false },
+          { id: "bb_curl", name: "Barbell Curl", target: "3×10–12 · 60–90 sn", note: "Son sette gerçek failure güvenli", isTime: false }
+        ]
+      },
+      car: {
+        id: "car",
+        title: "Çarşamba — Bench Press",
+        short: "Çar",
+        compounds: ["bench"],
+        accessories: [
+          { id: "lat_pd", name: "Lat Pulldown", target: "3×8–10 · 2 dk", note: "Son sette gerçek failure güvenli", isTime: false },
+          { id: "skull", name: "Skullcrusher (EZ-Bar)", target: "3×8–12 · 90 sn", note: "Baş hizası: kontrollü, temiz son tekrarda bırak", isTime: false },
+          { id: "plank", name: "Plank", target: "3×45–60 sn · 60 sn", note: "Bel düşmeye başlamadan bitir", isTime: true }
+        ]
+      },
+      cum: {
+        id: "cum",
+        title: "Cuma — Squat",
+        short: "Cum",
+        compounds: ["squat"],
+        accessories: [
+          { id: "cs_row", name: "Chest-Supported / Cable Row", target: "3×10–12 · 90 sn", note: "Sırt hacmi & omuz dengesi · son set failure güvenli", isTime: false },
+          { id: "oh_tri", name: "Overhead Cable Triceps Ext.", target: "3×10–12 · 60–90 sn", note: "Triceps uzun baş · son set failure güvenli", isTime: false },
+          { id: "face_pull", name: "Face Pull", target: "3×15–20 · 60–90 sn", note: "Arka omuz & rotator cuff · kontrollü çekiş", isTime: false },
+          { id: "bicep_21s", name: "21s", target: "2–3 set · 60–90 sn", note: "7 alt + 7 üst + 7 tam tekrar · sabit tempo", isTime: false }
+        ]
+      }
+    };
+
+    const LIFTS = {
+      dl: {
+        id: "dl",
+        day: "pzt",
+        name: "Deadlift",
+        short: "DL",
+        sets: 2,
+        dropPct: 0.10,
+        dropLabel: "−%10",
+        targets: ["4–6", "6–8"],
+        goal: 6,
+        restSec: 240,
+        restLabel: "4–5 dk",
+        defaultInc: 5,
+        isPrimaryFirst: true,
+        warmupNote: "İlk sette 40–60 kg civarı plaka ile başla; ısınmada yorulma."
+      },
+      ohp: {
+        id: "ohp",
+        day: "pzt",
+        name: "Overhead Press",
+        short: "OHP",
+        sets: 3,
+        dropPct: 0.05,
+        dropLabel: "−%5",
+        targets: ["6–8", "8–10", "10–12"],
+        goal: 8,
+        restSec: 180,
+        restLabel: "3–4 dk",
+        defaultInc: 2.5,
+        isPrimaryFirst: false,
+        warmupNote: "DL sonrası vücut sıcak: 1–2 hafif ısınma seti yeterli."
+      },
+      bench: {
+        id: "bench",
+        day: "car",
+        name: "Bench Press",
+        short: "Bench",
+        sets: 3,
+        dropPct: 0.05,
+        dropLabel: "−%5",
+        targets: ["6–8", "8–10", "10–12"],
+        goal: 8,
+        restSec: 210,
+        restLabel: "3–5 dk",
+        defaultInc: 2.5,
+        isPrimaryFirst: true,
+        warmupNote: "Boş bardan kademeli çık; omuz ve göğsü ısıt, güç çalma."
+      },
+      squat: {
+        id: "squat",
+        day: "cum",
+        name: "Squat",
+        short: "Squat",
+        sets: 3,
+        dropPct: 0.10,
+        dropLabel: "−%10",
+        targets: ["6–8", "8–10", "10–12"],
+        goal: 8,
+        restSec: 240,
+        restLabel: "3–5 dk",
+        defaultInc: 5,
+        isPrimaryFirst: true,
+        warmupNote: "Ağır sette kemer tak; ısınmayı yorucu olmayan kısa tekrarlarla tut."
+      }
+    };
+
+    function defaultState() {
+      return {
+        activeTab: "pzt",
+        bannerDismissed: false,
+        openWarmups: { dl: true, ohp: false, bench: true, squat: true },
+        settings: {
+          barWeight: 20,
+          hasMicroPlates: false, // 1.25 kg
+          has25Plate: false,
+          dlInc: 5,
+          squatInc: 5,
+          benchInc: 2.5,
+          ohpInc: 2.5
+        },
+        drafts: {
+          dl: { weight: 140, reps: ["", ""] },
+          ohp: { weight: 60, reps: ["", "", ""] },
+          bench: { weight: 100, reps: ["", "", ""] },
+          squat: { weight: 120, reps: ["", "", ""] }
+        },
+        accDrafts: {},
+        history: []
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultState();
+        const parsed = JSON.parse(raw);
+        const def = defaultState();
+        return {
+          ...def,
+          ...parsed,
+          openWarmups: { ...def.openWarmups, ...(parsed.openWarmups || {}) },
+          settings: { ...def.settings, ...(parsed.settings || {}) },
+          drafts: {
+            dl: { ...def.drafts.dl, ...((parsed.drafts && parsed.drafts.dl) || {}) },
+            ohp: { ...def.drafts.ohp, ...((parsed.drafts && parsed.drafts.ohp) || {}) },
+            bench: { ...def.drafts.bench, ...((parsed.drafts && parsed.drafts.bench) || {}) },
+            squat: { ...def.drafts.squat, ...((parsed.drafts && parsed.drafts.squat) || {}) }
+          },
+          accDrafts: parsed.accDrafts || {},
+          history: Array.isArray(parsed.history) ? parsed.history : []
+        };
+      } catch (e) {
+        return defaultState();
+      }
+    }
+
+    let state = loadState();
+    let toastTimer = null;
+    let resetConfirmStage = false;
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2300);
+    }
+
+    function fmtNum(n) {
+      if (isNaN(n)) return "—";
+      const rounded = Math.round(n * 100) / 100;
+      return String(rounded).replace(".", ",");
+    }
+
+    function roundStep(val, step) {
+      return Math.round(val / step) * step;
+    }
+
+    function getStep() {
+      return state.settings.hasMicroPlates ? 1.25 : 2.5;
+    }
+
+    function getInc(liftId) {
+      const s = state.settings;
+      if (liftId === "dl") return Number(s.dlInc);
+      if (liftId === "squat") return Number(s.squatInc);
+      if (liftId === "bench") return Number(s.benchInc);
+      return Number(s.ohpInc);
+    }
+
+    // Compute working set weights (chained breakdown matching Leangains examples)
+    function calcWorkWeights(liftId, topWeight) {
+      const lift = LIFTS[liftId];
+      const step = 2.5; // Standard bar load step (or allow 1.25 when micro enabled)
+      const activeStep = state.settings.hasMicroPlates ? 1.25 : 2.5;
+      const top = Math.max(0, Number(topWeight) || 0);
+      const weights = [top];
+      let prev = top;
+      for (let i = 1; i < lift.sets; i++) {
+        let w = roundStep(prev * (1 - lift.dropPct), activeStep);
+        if (w >= prev && prev > activeStep) {
+          w = Math.max(state.settings.barWeight, prev - activeStep);
+        }
+        if (w < state.settings.barWeight && top >= state.settings.barWeight) {
+          w = state.settings.barWeight;
+        }
+        weights.push(w);
+        prev = w;
+      }
+      return weights;
+    }
+
+    function calcWarmups(liftId, topWeight) {
+      const bar = Number(state.settings.barWeight) || 20;
+      const step = 2.5;
+      const top = Number(topWeight) || 0;
+      const lift = LIFTS[liftId];
+      if (top <= bar) return [];
+
+      if (!lift.isPrimaryFirst) {
+        // Secondary compound (OHP after DL): 1-2 quick warm-ups
+        const w1 = Math.max(bar, roundStep(top * 0.5, step));
+        const w2 = Math.max(bar, roundStep(top * 0.75, step));
+        const list = [];
+        if (w1 < top) list.push({ label: "~%50", weight: w1, reps: "5 tekrar", rest: "45–60 sn" });
+        if (w2 < top && w2 > w1) list.push({ label: "~%75", weight: w2, reps: "2–3 tekrar", rest: "60–90 sn" });
+        if (!list.length) list.push({ label: "Boş bar", weight: bar, reps: "5–8 tekrar", rest: "45 sn" });
+        return list;
+      }
+
+      const out = [];
+      let startW = bar;
+      if (liftId === "dl" && top >= 80) {
+        startW = Math.min(60, Math.max(40, roundStep(top * 0.4, 10)));
+      }
+      out.push({
+        label: liftId === "dl" && startW > bar ? "Hafif plaka" : "Boş bar",
+        weight: startW,
+        reps: "8–10 tekrar",
+        rest: "45–60 sn"
+      });
+
+      const stages = [
+        { pct: 0.50, label: "~%50", reps: "5 tekrar", rest: "1 dk" },
+        { pct: 0.70, label: "~%70", reps: "3 tekrar", rest: "1,5–2 dk" },
+        { pct: 0.85, label: "~%85", reps: "1–2 tekrar", rest: "2–3 dk" }
+      ];
+
+      let lastW = startW;
+      for (const st of stages) {
+        const w = roundStep(top * st.pct, step);
+        if (w > lastW && w < top) {
+          out.push({ label: st.label, weight: w, reps: st.reps, rest: st.rest });
+          lastW = w;
+        }
+      }
+      return out;
+    }
+
+    function calcPlatesPerSide(totalWeight) {
+      const bar = Number(state.settings.barWeight) || 20;
+      const w = Number(totalWeight) || 0;
+      if (w <= bar) return "Boş bar";
+      let rem = (w - bar) / 2;
+      const avail = [];
+      if (state.settings.has25Plate) avail.push(25);
+      avail.push(20, 15, 10, 5, 2.5, 1.25);
+      const parts = [];
+      let leftover = rem;
+      for (const p of avail) {
+        const count = Math.floor((leftover + 0.001) / p);
+        if (count > 0) {
+          parts.push(`${count}×${fmtNum(p)}`);
+          leftover = Math.round((leftover - count * p) * 100) / 100;
+        }
+      }
+      if (!parts.length) return "Boş bar";
+      let txt = `Tek taraf: ${parts.join(" + ")}`;
+      if (leftover >= 0.1) {
+        txt += ` (+${fmtNum(leftover)} kg)`;
+      }
+      return txt;
+    }
+
+    // Detect stall: last 3 saved sessions for liftId at same weight without beating earliest rep
+    function getLiftHistory(liftId) {
+      const items = [];
+      for (let i = state.history.length - 1; i >= 0; i--) {
+        const h = state.history[i];
+        if (h.lifts && h.lifts[liftId]) {
+          items.push({ date: h.date, ...h.lifts[liftId] });
+        }
+      }
+      return items; // newest first
+    }
+
+    function analyzeLiftStatus(liftId, currentWeight, currentRep1) {
+      const lift = LIFTS[liftId];
+      const inc = getInc(liftId);
+      const hist = getLiftHistory(liftId);
+
+      const repVal = currentRep1 !== "" && currentRep1 !== null && !isNaN(Number(currentRep1))
+        ? Number(currentRep1)
+        : null;
+
+      if (repVal !== null && repVal >= lift.goal) {
+        const nextW = Math.round((Number(currentWeight) + inc) * 100) / 100;
+        return {
+          type: "up",
+          cls: "status-green",
+          badge: "badge-green",
+          badgeText: `Hedef ✓ (+${fmtNum(inc)})`,
+          msg: `1. sette <strong>${repVal}</strong> çıktı (hedef ${lift.goal}). Gelecek hafta <strong>${fmtNum(nextW)} kg</strong> önerilir.`,
+          actionLabel: `${fmtNum(nextW)} kg yap`,
+          actionWeight: nextW,
+          isDeload: false
+        };
+      }
+
+      // Check stall using recent history (include draft if user typed rep < goal)
+      const recent = [...hist];
+      if (repVal !== null && repVal < lift.goal) {
+        const lastDate = new Date().toLocaleDateString("tr-TR");
+        if (!recent.length || recent[0].reps[0] !== repVal || Number(recent[0].weight) !== Number(currentWeight)) {
+          recent.unshift({ date: lastDate, weight: Number(currentWeight), reps: [repVal] });
+        }
+      }
+
+      if (recent.length >= 3) {
+        const a = recent[0], b = recent[1], c = recent[2];
+        const sameW = Math.abs(Number(a.weight) - Number(currentWeight)) < 0.01 &&
+                      Math.abs(Number(b.weight) - Number(currentWeight)) < 0.01 &&
+                      Math.abs(Number(c.weight) - Number(currentWeight)) < 0.01;
+        const r0 = Number((a.reps && a.reps[0]) || 0);
+        const r1 = Number((b.reps && b.reps[0]) || 0);
+        const r2 = Number((c.reps && c.reps[0]) || 0);
+        const noProgress = r0 < lift.goal && r1 < lift.goal && r2 < lift.goal && r0 <= Math.max(r1, r2);
+        if (sameW && noProgress) {
+          const activeStep = getStep();
+          const deloadW = Math.max(state.settings.barWeight, roundStep(Number(currentWeight) * 0.90, activeStep));
+          return {
+            type: "deload",
+            cls: "status-red",
+            badge: "badge-red",
+            badgeText: "3 seans takılma",
+            msg: `Aynı kiloda 3 antrenmandır artış yok. Önce uyku/stres/kalori açığını kontrol et; sürerse <strong>−%10 deload (${fmtNum(deloadW)} kg)</strong>.`,
+            actionLabel: `${fmtNum(deloadW)} kg'a in`,
+            actionWeight: deloadW,
+            isDeload: true
+          };
+        }
+      }
+
+      if (repVal !== null && repVal < lift.goal) {
+        return {
+          type: "hold",
+          cls: "status-amber",
+          badge: "badge-amber",
+          badgeText: `${lift.goal - repVal} tekrar kaldı`,
+          msg: `Aynı kiloda kal (<strong>${fmtNum(currentWeight)} kg</strong>). Diyetteyken gücün sabit kalması da kazançtır.`,
+          actionLabel: null
+        };
+      }
+
+      return {
+        type: "idle",
+        cls: "status-neutral",
+        badge: "badge-blue",
+        badgeText: `Hedef: ${lift.goal} tekrar`,
+        msg: `Tüm çalışma setlerinde <strong>temiz formda maksimum çaba (AMRAP)</strong>. 1. sette <strong>${lift.goal}+</strong> çıkarsa haftaya +${fmtNum(inc)} kg.`,
+        actionLabel: null
+      };
+    }
+
+    function renderWorkoutTab(dayId) {
+      const day = PROGRAM[dayId];
+      let html = `<div class="section-title" style="margin-top:2px;"><span>${day.title}</span><span>${day.compounds.length} Ana · ${day.accessories.length} Yan</span></div>`;
+
+      for (const liftId of day.compounds) {
+        const lift = LIFTS[liftId];
+        const draft = state.drafts[liftId];
+        const workWeights = calcWorkWeights(liftId, draft.weight);
+        const warmups = calcWarmups(liftId, draft.weight);
+        const status = analyzeLiftStatus(liftId, draft.weight, draft.reps[0]);
+        const step = getStep();
+        const isWarmOpen = !!state.openWarmups[liftId];
+        const lastHist = getLiftHistory(liftId)[0];
+
+        html += `
+        <section class="card" id="card-${liftId}">
+          <div class="card-header">
+            <div>
+              <h2 class="lift-title">${lift.name}</h2>
+              <p class="lift-meta">
+                RPT ${lift.sets} set · ${lift.dropLabel} düşüş · ${lift.restLabel}
+                ${lastHist ? ` · Son: ${fmtNum(lastHist.weight)}×${lastHist.reps[0] || "?"}` : ""}
+              </p>
+            </div>
+            <div class="badges">
+              <span class="badge ${status.badge}">${status.badgeText}</span>
+            </div>
+          </div>
+
+          <div class="weight-control">
+            <div class="weight-label-row">
+              <span>1. Tepe Set Kilosu</span>
+              <span class="tabular" style="color:var(--text-dim);">Adım: ${fmtNum(step)} kg · Artış: +${fmtNum(getInc(liftId))}</span>
+            </div>
+            <div class="stepper">
+              <button class="step-btn" type="button" onclick="adjustWeight('${liftId}', -${step})">−${fmtNum(step)}</button>
+              <div class="weight-input-wrap">
+                <input
+                  class="weight-input tabular"
+                  type="number"
+                  step="0.25"
+                  inputmode="decimal"
+                  value="${draft.weight}"
+                  onchange="setWeight('${liftId}', this.value)"
+                  oninput="setWeightLive('${liftId}', this.value)"
+                  aria-label="${lift.name} tepe set kilosu"
+                />
+                <span class="weight-unit">kg</span>
+              </div>
+              <button class="step-btn" type="button" onclick="adjustWeight('${liftId}', ${step})">+${fmtNum(step)}</button>
+            </div>
+          </div>
+
+          <button class="warmup-toggle ${isWarmOpen ? "open" : ""}" type="button" onclick="toggleWarmup('${liftId}')">
+            <span>Isınma Setleri (${warmups.length} basamak · yorulma yok)</span>
+            <span class="arrow">▾</span>
+          </button>
+          <div class="warmup-box ${isWarmOpen ? "open" : ""}" id="warmup-${liftId}">
+            ${warmups.map(w => `
+              <div class="warmup-row">
+                <div class="warmup-left">
+                  <span class="warmup-main tabular">${fmtNum(w.weight)} kg × ${w.reps}</span>
+                  <span class="warmup-sub">${w.label} · ${w.rest} dinlen</span>
+                </div>
+                <div class="plate-pill tabular">${calcPlatesPerSide(w.weight)}</div>
+              </div>
+            `).join("")}
+            <div style="font-size:11px;color:var(--text-dim);padding:6px 0 2px;">${lift.warmupNote}</div>
+          </div>
+
+          <div class="set-list" id="sets-${liftId}">
+            ${workWeights.map((w, idx) => `
+              <div class="set-row ${idx === 0 ? "top-set" : ""}">
+                <div>
+                  <div class="set-row-top">
+                    <span class="set-name">${idx === 0 ? "Set 1 · Tepe" : `Set ${idx + 1} · ${lift.dropLabel}`}</span>
+                    <span class="set-weight tabular">${fmtNum(w)} kg</span>
+                    <span class="set-target">Hedef: ${lift.targets[idx]}</span>
+                  </div>
+                  <div class="set-plates tabular">${calcPlatesPerSide(w)}</div>
+                </div>
+                <div class="rep-box">
+                  <label for="rep-${liftId}-${idx}">Tekrar</label>
+                  <div class="rep-input-wrap">
+                    <button class="rep-mini-btn" type="button" onclick="adjustRep('${liftId}', ${idx}, -1)">−</button>
+                    <input
+                      id="rep-${liftId}-${idx}"
+                      class="rep-input tabular"
+                      type="number"
+                      inputmode="numeric"
+                      min="0"
+                      max="40"
+                      placeholder="${idx === 0 ? lift.goal : ""}"
+                      value="${draft.reps[idx] ?? ""}"
+                      oninput="setRep('${liftId}', ${idx}, this.value)"
+                    />
+                    <button class="rep-mini-btn" type="button" onclick="adjustRep('${liftId}', ${idx}, 1)">+</button>
+                  </div>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+
+          <div class="rest-row">
+            <button class="chip-btn" type="button" onclick="startPresetTimer(${lift.restSec})">
+              ⏱ ${Math.round(lift.restSec / 60)} dk dinlenme başlat
+            </button>
+            <span style="font-size:11px;color:var(--text-dim);">Her set temiz AMRAP</span>
+          </div>
+
+          <div class="status-box ${status.cls}" id="status-${liftId}">
+            <span>${status.msg}</span>
+            ${status.actionLabel ? `<button class="apply-btn ${status.isDeload ? "red" : ""}" type="button" onclick="applyWeight('${liftId}', ${status.actionWeight})">${status.actionLabel}</button>` : ""}
+          </div>
+        </section>`;
+      }
+
+      // Accessories Card
+      html += `
+        <div class="section-title">
+          <span>Yan Hareketler</span>
+          <span>İzole son sette failure güvenli</span>
+        </div>
+        <section class="card">
+          ${day.accessories.map(acc => {
+            const ad = state.accDrafts[acc.id] || { w: "", r: "" };
+            return `
+            <div class="acc-item">
+              <div class="acc-top">
+                <div>
+                  <div class="acc-name">${acc.name}</div>
+                  <div class="acc-note">${acc.target} · ${acc.note}</div>
+                </div>
+                <button class="chip-btn" type="button" style="padding:4px 8px;font-size:11px;" onclick="startPresetTimer(${acc.id === 'bb_row' ? 150 : acc.id === 'lat_pd' ? 120 : acc.id === 'plank' ? 60 : 90})">⏱</button>
+              </div>
+              <div class="acc-inputs">
+                <input class="mini-field tabular" type="text" inputmode="decimal" placeholder="${acc.isTime ? "Ek ağırlık (ops.)" : "Kilo (kg)"}" value="${ad.w || ""}" oninput="setAccDraft('${acc.id}','w',this.value)" />
+                <input class="mini-field tabular" type="text" placeholder="${acc.isTime ? "Süre (örn. 50/50/45)" : "Tekrar (örn. 12/11/10)"}" value="${ad.r || ""}" oninput="setAccDraft('${acc.id}','r',this.value)" />
+                <span style="font-size:11px;color:var(--text-dim);text-align:right;">ops.</span>
+              </div>
+            </div>`;
+          }).join("")}
+        </section>
+
+        <button class="btn-primary" type="button" onclick="saveWorkoutDay('${dayId}')">
+          ✓ ${day.short} Antrenmanını Kaydet
+        </button>
+        <p style="text-align:center;font-size:11.5px;color:var(--text-dim);margin:8px 0 0;">
+          Ana hareket tekrarlarını girdikten sonra kaydet; geçmiş ve takılma analizi otomatik güncellenir.
+        </p>
+      `;
+
+      return html;
+    }
+
+    function buildMiniTrend(liftId) {
+      const items = getLiftHistory(liftId).slice(0, 8).reverse();
+      if (items.length < 2) return "";
+      const vals = items.map(x => Number(x.weight) || 0);
+      const min = Math.min(...vals);
+      const max = Math.max(...vals);
+      const span = max - min || 1;
+      const w = 120, h = 28, pad = 3;
+      const pts = vals.map((v, i) => {
+        const x = pad + (i / (vals.length - 1)) * (w - pad * 2);
+        const y = h - pad - ((v - min) / span) * (h - pad * 2);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      }).join(" ");
+      return `<svg class="trend-svg" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
+        <polyline fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="${pts}" />
+      </svg>`;
+    }
+
+    function renderHistoryTab() {
+      const ids = ["dl", "ohp", "bench", "squat"];
+      let html = `<div class="section-title" style="margin-top:2px;"><span>4 Ana Hareket Özeti</span><span>Güncel durum</span></div>`;
+      html += `<div class="summary-grid">`;
+      for (const id of ids) {
+        const lift = LIFTS[id];
+        const draft = state.drafts[id];
+        const latest = getLiftHistory(id)[0];
+        const st = analyzeLiftStatus(id, draft.weight, latest ? latest.reps[0] : draft.reps[0]);
+        html += `
+        <div class="summary-tile">
+          <div class="s-name">${lift.name}</div>
+          <div class="s-val tabular">${fmtNum(draft.weight)} kg</div>
+          <div class="s-sub">${latest ? `Son: ${fmtNum(latest.weight)}×${latest.reps[0] ?? "?"} (${latest.date})` : `Hedef: ${lift.goal} tekrar`}</div>
+          <span class="badge ${st.badge}">${st.badgeText}</span>
+          ${buildMiniTrend(id)}
+        </div>`;
+      }
+      html += `</div>`;
+
+      html += `
+        <div class="card">
+          <div class="card-header" style="margin-bottom:8px;">
+            <div>
+              <h2 class="lift-title">Haftalık Özet & Yedek</h2>
+              <p class="lift-meta">Gemini'ye yapıştırmak için 4 sayılık özet veya JSON yedek</p>
+            </div>
+          </div>
+          <button class="btn-primary" style="margin-top:0;height:46px;font-size:14px;" type="button" onclick="copyWeeklySummary()">
+            📋 Haftalık Özet (4 Sayı) Kopyala
+          </button>
+          <div class="btn-grid" style="margin-top:8px;">
+            <button class="btn-secondary" type="button" onclick="exportJson()">↓ JSON Dışa Aktar</button>
+            <button class="btn-secondary" type="button" onclick="openImportModal()">↑ JSON İçe Aktar</button>
+          </div>
+        </div>
+      `;
+
+      html += `<div class="section-title"><span>Kayıtlı Antrenmanlar</span><span>${state.history.length} kayıt</span></div>`;
+      if (!state.history.length) {
+        html += `<div class="card empty-state">Henüz kaydedilmiş antrenman yok. Pzt / Çar / Cum sekmesinden tekrarlarını girip <strong>Antrenmanı Kaydet</strong>'e basabilirsin.</div>`;
+      } else {
+        html += `<div class="card">`;
+        const rev = [...state.history].map((h, i) => ({ h, i })).reverse();
+        for (const { h, i } of rev) {
+          const lines = [];
+          if (h.lifts) {
+            for (const lid of Object.keys(h.lifts)) {
+              const item = h.lifts[lid];
+              const l = LIFTS[lid];
+              if (!l) continue;
+              const repStr = (item.reps || []).filter(r => r !== "" && r !== null).join(" / ");
+              lines.push(`<strong>${l.short}:</strong> ${fmtNum(item.weight)} kg → ${repStr || "—"}`);
+            }
+          }
+          let accCount = 0;
+          if (h.accessories) accCount = Object.keys(h.accessories).length;
+          html += `
+          <div class="log-entry">
+            <div>
+              <div class="log-date tabular">${h.date} · ${h.dayLabel || h.day} ${accCount ? `· ${accCount} yan kayıt` : ""}</div>
+              <div class="log-lines tabular">${lines.join("<br/>") || "Kayıt detayı yok"}</div>
+            </div>
+            <button class="del-log-btn" type="button" onclick="deleteHistoryItem(${i})">Sil</button>
+          </div>`;
+        }
+        html += `</div>`;
+      }
+
+      return html;
+    }
+
+    function renderRulesTab() {
+      const s = state.settings;
+      return `
+        <div class="section-title" style="margin-top:2px;"><span>Hesaplayıcı Ayarları</span><span>Salona göre</span></div>
+        <div class="card">
+          <div class="setting-row">
+            <div>
+              <div>Bar Ağırlığı</div>
+              <div class="setting-desc">Tek taraf plaka hesabı için</div>
+            </div>
+            <select class="select-mini" onchange="updateSetting('barWeight', Number(this.value))">
+              <option value="20" ${s.barWeight === 20 ? "selected" : ""}>20 kg (Standart)</option>
+              <option value="15" ${s.barWeight === 15 ? "selected" : ""}>15 kg</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <div>
+              <div>1,25 kg Mikro Plaka Var</div>
+              <div class="setting-desc">Açıkken 1,25 kg yuvarlama/adım kullanılır</div>
+            </div>
+            <label class="toggle">
+              <input type="checkbox" ${s.hasMicroPlates ? "checked" : ""} onchange="updateSetting('hasMicroPlates', this.checked)" />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="setting-row">
+            <div>
+              <div>25 kg Plaka Var</div>
+              <div class="setting-desc">Plaka hesabında 25 kg kullanılsın</div>
+            </div>
+            <label class="toggle">
+              <input type="checkbox" ${s.has25Plate ? "checked" : ""} onchange="updateSetting('has25Plate', this.checked)" />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="setting-row">
+            <div>
+              <div>Deadlift Artışı</div>
+              <div class="setting-desc">1. sette 6 tekrar çıkınca</div>
+            </div>
+            <select class="select-mini" onchange="updateSetting('dlInc', Number(this.value))">
+              <option value="5" ${s.dlInc === 5 ? "selected" : ""}>+5 kg</option>
+              <option value="2.5" ${s.dlInc === 2.5 ? "selected" : ""}>+2,5 kg</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <div>
+              <div>Squat Artışı</div>
+              <div class="setting-desc">1. sette 8 tekrar çıkınca</div>
+            </div>
+            <select class="select-mini" onchange="updateSetting('squatInc', Number(this.value))">
+              <option value="5" ${s.squatInc === 5 ? "selected" : ""}>+5 kg</option>
+              <option value="2.5" ${s.squatInc === 2.5 ? "selected" : ""}>+2,5 kg</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <div>
+              <div>Bench & OHP Artışı</div>
+              <div class="setting-desc">1. sette 8 tekrar çıkınca</div>
+            </div>
+            <select class="select-mini" onchange="state.settings.ohpInc = Number(this.value); state.settings.benchInc = Number(this.value); saveState(); render();">
+              <option value="2.5" ${s.ohpInc === 2.5 ? "selected" : ""}>+2,5 kg</option>
+              <option value="1.25" ${s.ohpInc === 1.25 ? "selected" : ""}>+1,25 kg</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="section-title"><span>Uygulanan RPT Kuralları</span><span>Özet</span></div>
+        <div class="card">
+          <ul class="rule-list">
+            <li><strong>Arka set düşüşleri (Leangains):</strong> Deadlift &amp; Squat <strong>−%10</strong>, Bench Press &amp; OHP <strong>−%5</strong> (bir önceki setten hesaplanır).</li>
+            <li><strong>Kilo artışı (tek sayı takibi):</strong> Yalnızca 1. tepe sete bakılır — <strong>DL 6 tekrar</strong>, <strong>Bench / OHP / Squat 8 temiz tekrar</strong> çıkınca sonraki hafta artış yapılır.</li>
+            <li><strong>Efor ve failure sınırı:</strong> Ana hareketlerde <strong>her çalışma seti temiz formda maksimum çaba (AMRAP)</strong>; bir sonraki tekrardan emin olmadığın yerde bırak. <strong>Gerçek failure</strong> yalnızca güvenli kablo, makine ve kol yan hareketlerinin son setinde yapılır (Barbell Row'da bel formunu koru, Skullcrusher'da kontrollü bırak).</li>
+            <li><strong>Isınma setleri:</strong> Yalnızca eklemleri ve sinir sistemini hazırlar; güç çalmaz, yorulma yaratmaz.</li>
+            <li><strong>Takılma &amp; deload:</strong> Aynı kiloda <strong>3 antrenman üst üste</strong> artış olmazsa önce uyku, stres ve kalori açığını gözden geçir; gerekirse yalnızca o harekette <strong>−%10</strong> düşüp tekrar tırman.</li>
+            <li><strong>Diyet modu notu:</strong> Kalori açığındayken sayıların sabit kalması kas koruması demektir. Toparlanma zorlanırsa önce yan hareketleri 3 setten 2 sete indir; ağır ana setlere dokunma.</li>
+          </ul>
+        </div>
+
+        <div class="section-title"><span>iPhone Ana Ekrana Ekleme</span><span>Kısa not</span></div>
+        <div class="card" style="font-size:12.5px;color:#cbd5e1;line-height:1.5;">
+          Bu dosya bir <strong>https://</strong> adresinden <strong>Safari</strong> ile açıldığında: alttaki <strong>Paylaş</strong> simgesi (kare içinden ok) → <strong>Ana Ekrana Ekle</strong> → <strong>Ekle</strong>. Veriler cihazdaki tarayıcı depolamasında saklanır; arada bir <em>Geçmiş → JSON Dışa Aktar</em> ile yedek al.
+        </div>
+
+        <button id="reset-btn" class="btn-secondary btn-danger" type="button" onclick="handleReset()">
+          ${resetConfirmStage ? "Emin misin? Tüm verileri sıfırla" : "Tüm Kayıtları ve Ayarları Sıfırla"}
+        </button>
+      `;
+    }
+
+    function render() {
+      const content = document.getElementById("app-content");
+      const tab = state.activeTab;
+      if (tab === "pzt" || tab === "car" || tab === "cum") {
+        content.innerHTML = renderWorkoutTab(tab);
+      } else if (tab === "history") {
+        content.innerHTML = renderHistoryTab();
+      } else {
+        content.innerHTML = renderRulesTab();
+      }
+
+      document.querySelectorAll(".nav-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.tab === tab);
+      });
+
+      const banner = document.getElementById("sample-banner");
+      banner.classList.toggle("hidden", state.bannerDismissed || state.history.length > 0 || (tab === "history" || tab === "rules"));
+    }
+
+    function switchTab(tab) {
+      resetConfirmStage = false;
+      state.activeTab = tab;
+      saveState();
+      render();
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+
+    function dismissBanner() {
+      state.bannerDismissed = true;
+      saveState();
+      render();
+    }
+
+    function toggleWarmup(liftId) {
+      state.openWarmups[liftId] = !state.openWarmups[liftId];
+      saveState();
+      render();
+    }
+
+    function adjustWeight(liftId, delta) {
+      const cur = Number(state.drafts[liftId].weight) || 0;
+      const next = Math.max(0, Math.round((cur + delta) * 100) / 100);
+      state.drafts[liftId].weight = next;
+      state.bannerDismissed = true;
+      saveState();
+      render();
+    }
+
+    function setWeight(liftId, val) {
+      const n = parseFloat(String(val).replace(",", "."));
+      state.drafts[liftId].weight = isNaN(n) ? 0 : Math.max(0, n);
+      state.bannerDismissed = true;
+      saveState();
+      render();
+    }
+
+    function setWeightLive(liftId, val) {
+      const n = parseFloat(String(val).replace(",", "."));
+      if (isNaN(n)) return;
+      state.drafts[liftId].weight = Math.max(0, n);
+      state.bannerDismissed = true;
+      saveState();
+      // Update warmups, sets & status without losing input focus
+      const lift = LIFTS[liftId];
+      const workWeights = calcWorkWeights(liftId, n);
+      const warmups = calcWarmups(liftId, n);
+      const warmBox = document.getElementById(`warmup-${liftId}`);
+      if (warmBox) {
+        warmBox.innerHTML = warmups.map(w => `
+          <div class="warmup-row">
+            <div class="warmup-left">
+              <span class="warmup-main tabular">${fmtNum(w.weight)} kg × ${w.reps}</span>
+              <span class="warmup-sub">${w.label} · ${w.rest} dinlen</span>
+            </div>
+            <div class="plate-pill tabular">${calcPlatesPerSide(w.weight)}</div>
+          </div>
+        `).join("") + `<div style="font-size:11px;color:var(--text-dim);padding:6px 0 2px;">${lift.warmupNote}</div>`;
+      }
+      const setsBox = document.getElementById(`sets-${liftId}`);
+      if (setsBox) {
+        const draft = state.drafts[liftId];
+        setsBox.querySelectorAll(".set-row").forEach((row, idx) => {
+          const wEl = row.querySelector(".set-weight");
+          const pEl = row.querySelector(".set-plates");
+          if (wEl) wEl.textContent = `${fmtNum(workWeights[idx])} kg`;
+          if (pEl) pEl.textContent = calcPlatesPerSide(workWeights[idx]);
+        });
+        updateStatusDom(liftId);
+      }
+    }
+
+    function updateStatusDom(liftId) {
+      const draft = state.drafts[liftId];
+      const status = analyzeLiftStatus(liftId, draft.weight, draft.reps[0]);
+      const stEl = document.getElementById(`status-${liftId}`);
+      if (stEl) {
+        stEl.className = `status-box ${status.cls}`;
+        stEl.innerHTML = `<span>${status.msg}</span>${status.actionLabel ? `<button class="apply-btn ${status.isDeload ? "red" : ""}" type="button" onclick="applyWeight('${liftId}', ${status.actionWeight})">${status.actionLabel}</button>` : ""}`;
+      }
+      const card = document.getElementById(`card-${liftId}`);
+      if (card) {
+        const b = card.querySelector(".badges .badge");
+        if (b) {
+          b.className = `badge ${status.badge}`;
+          b.textContent = status.badgeText;
+        }
+      }
+    }
+
+    function applyWeight(liftId, nextW) {
+      state.drafts[liftId].weight = nextW;
+      state.drafts[liftId].reps = state.drafts[liftId].reps.map(() => "");
+      state.bannerDismissed = true;
+      saveState();
+      render();
+      showToast(`${LIFTS[liftId].name} → ${fmtNum(nextW)} kg uygulandı`);
+    }
+
+    function setRep(liftId, idx, val) {
+      state.drafts[liftId].reps[idx] = val;
+      saveState();
+      updateStatusDom(liftId);
+    }
+
+    function adjustRep(liftId, idx, delta) {
+      const lift = LIFTS[liftId];
+      const cur = state.drafts[liftId].reps[idx];
+      let base = cur === "" || cur === null ? (idx === 0 ? lift.goal - 1 : lift.goal + 1) : Number(cur);
+      const next = Math.max(0, Math.min(40, base + delta));
+      state.drafts[liftId].reps[idx] = String(next);
+      saveState();
+      const input = document.getElementById(`rep-${liftId}-${idx}`);
+      if (input) input.value = String(next);
+      updateStatusDom(liftId);
+    }
+
+    function setAccDraft(accId, field, val) {
+      if (!state.accDrafts[accId]) state.accDrafts[accId] = { w: "", r: "" };
+      state.accDrafts[accId][field] = val;
+      saveState();
+    }
+
+    function saveWorkoutDay(dayId) {
+      const day = PROGRAM[dayId];
+      const liftsPayload = {};
+      let anyRep = false;
+      for (const lid of day.compounds) {
+        const d = state.drafts[lid];
+        const cleanReps = d.reps.map(r => r === "" || r === null ? "" : Number(r));
+        if (cleanReps[0] !== "") anyRep = true;
+        liftsPayload[lid] = {
+          weight: Number(d.weight),
+          reps: cleanReps
+        };
+      }
+
+      const accPayload = {};
+      for (const acc of day.accessories) {
+        const ad = state.accDrafts[acc.id];
+        if (ad && ((ad.w && ad.w.trim()) || (ad.r && ad.r.trim()))) {
+          accPayload[acc.id] = { name: acc.name, w: ad.w || "", r: ad.r || "" };
+        }
+      }
+
+      if (!anyRep && !Object.keys(accPayload).length) {
+        showToast("Önce en az 1. tepe set tekrarını gir");
+        return;
+      }
+
+      const entry = {
+        date: new Date().toLocaleDateString("tr-TR"),
+        iso: new Date().toISOString(),
+        day: dayId,
+        dayLabel: day.short,
+        lifts: liftsPayload,
+        accessories: accPayload
+      };
+
+      state.history.push(entry);
+      // Clear current day's entered reps so next week starts clean (keep weights!)
+      for (const lid of day.compounds) {
+        state.drafts[lid].reps = LIFTS[lid].sets === 2 ? ["", ""] : ["", "", ""];
+      }
+      state.bannerDismissed = true;
+      saveState();
+      render();
+      showToast(`${day.short} antrenmanı kaydedildi!`);
+    }
+
+    function deleteHistoryItem(index) {
+      if (index < 0 || index >= state.history.length) return;
+      state.history.splice(index, 1);
+      saveState();
+      render();
+      showToast("Kayıt silindi");
+    }
+
+    function updateSetting(key, val) {
+      state.settings[key] = val;
+      saveState();
+      render();
+    }
+
+    function handleReset() {
+      if (!resetConfirmStage) {
+        resetConfirmStage = true;
+        render();
+        setTimeout(() => {
+          if (resetConfirmStage) {
+            resetConfirmStage = false;
+            if (state.activeTab === "rules") render();
+          }
+        }, 4500);
+        return;
+      }
+      localStorage.removeItem(STORAGE_KEY);
+      state = defaultState();
+      resetConfirmStage = false;
+      render();
+      showToast("Tüm veriler sıfırlandı");
+    }
+
+    function copyTextFallback(text, okMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(okMsg);
+        }).catch(() => {
+          openCopyModal("Özeti Kopyala", "Aşağıdaki metni seçip kopyala:", text);
+        });
+      } else {
+        openCopyModal("Özeti Kopyala", "Aşağıdaki metni seçip kopyala:", text);
+      }
+    }
+
+    function copyWeeklySummary() {
+      const today = new Date().toLocaleDateString("tr-TR");
+      const lineFor = (id) => {
+        const l = LIFTS[id];
+        const latest = getLiftHistory(id)[0];
+        const w = latest ? latest.weight : state.drafts[id].weight;
+        const r = latest && latest.reps[0] !== "" ? latest.reps[0] : (state.drafts[id].reps[0] || "?");
+        return `${l.short} ${fmtNum(w)}x${r} (hedef ${l.goal})`;
+      };
+      const txt = `RPT Haftalık Özet (${today})
+Pzt: ${lineFor("dl")} | ${lineFor("ohp")}
+Çar: ${lineFor("bench")}
+Cum: ${lineFor("squat")}`;
+      copyTextFallback(txt, "4 sayılık özet kopyalandı!");
+    }
+
+    function exportJson() {
+      const data = JSON.stringify(state, null, 2);
+      try {
+        const blob = new Blob([data], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `rpt-yedek-${new Date().toISOString().slice(0,10)}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast("JSON yedeği indirildi");
+      } catch (e) {
+        openCopyModal("JSON Dışa Aktar", "Aşağıdaki JSON verisini kopyalayıp Notlar'a kaydet:", data);
+      }
+    }
+
+    function openCopyModal(title, desc, text) {
+      document.getElementById("modal-title").textContent = title;
+      document.getElementById("modal-desc").textContent = desc;
+      const ta = document.getElementById("modal-textarea");
+      ta.value = text;
+      const act = document.getElementById("modal-action");
+      act.textContent = "Tümünü Seç & Kopyala";
+      act.onclick = () => {
+        ta.select();
+        ta.setSelectionRange(0, 99999);
+        try { document.execCommand("copy"); } catch (e) {}
+        showToast("Kopyalandı");
+      };
+      document.getElementById("json-modal").classList.add("open");
+    }
+
+    function openImportModal() {
+      document.getElementById("modal-title").textContent = "JSON İçe Aktar";
+      document.getElementById("modal-desc").textContent = "Daha önce aldığın JSON yedeğini buraya yapıştır:";
+      const ta = document.getElementById("modal-textarea");
+      ta.value = "";
+      const act = document.getElementById("modal-action");
+      act.textContent = "Geri Yükle";
+      act.onclick = () => {
+        try {
+          const parsed = JSON.parse(ta.value);
+          if (!parsed || typeof parsed !== "object" || !parsed.drafts) {
+            showToast("Geçersiz yedek formatı");
+            return;
+          }
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
+          state = loadState();
+          closeModal();
+          render();
+          showToast("Yedek başarıyla yüklendi");
+        } catch (e) {
+          showToast("JSON okunamadı");
+        }
+      };
+      document.getElementById("json-modal").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("json-modal").classList.remove("open");
+    }
+
+    // ---- Timestamp-based Rest Timer (survives iOS screen lock) ----
+    let timerDuration = 180;
+    let timerRemaining = 180;
+    let timerEndMs = null;
+    let timerInterval = null;
+    let audioCtx = null;
+
+    function formatTime(sec) {
+      const s = Math.max(0, Math.ceil(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+    }
+
+    function playDoneBeep() {
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const now = audioCtx.currentTime;
+        [0, 0.22].forEach(offset => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(880, now + offset);
+          gain.gain.setValueAtTime(0.18, now + offset);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.16);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now + offset);
+          osc.stop(now + offset + 0.18);
+        });
+      } catch (e) {}
+      try {
+        if (navigator.vibrate) navigator.vibrate([150, 80, 150]);
+      } catch (e) {}
+    }
+
+    function updateTimerUI() {
+      const disp = document.getElementById("timer-display");
+      const btn = document.getElementById("timer-toggle");
+      const bar = document.getElementById("timer-bar");
+      disp.textContent = formatTime(timerRemaining);
+      if (timerEndMs !== null) {
+        bar.classList.add("running");
+        bar.classList.remove("done");
+        btn.textContent = "Durdur";
+      } else if (timerRemaining <= 0) {
+        bar.classList.remove("running");
+        bar.classList.add("done");
+        btn.textContent = "Tekrar";
+      } else {
+        bar.classList.remove("running", "done");
+        btn.textContent = "Başlat";
+      }
+    }
+
+    function tickTimer() {
+      if (timerEndMs === null) return;
+      const left = (timerEndMs - Date.now()) / 1000;
+      if (left <= 0) {
+        timerRemaining = 0;
+        timerEndMs = null;
+        clearInterval(timerInterval);
+        timerInterval = null;
+        updateTimerUI();
+        playDoneBeep();
+        showToast("Dinlenme bitti — sıradaki sete hazır!");
+        return;
+      }
+      timerRemaining = left;
+      updateTimerUI();
+    }
+
+    function startTimer() {
+      // Unlock audio on user gesture for iOS Safari
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+      } catch (e) {}
+      if (timerRemaining <= 0) timerRemaining = timerDuration;
+      timerEndMs = Date.now() + timerRemaining * 1000;
+      clearInterval(timerInterval);
+      timerInterval = setInterval(tickTimer, 250);
+      updateTimerUI();
+    }
+
+    function toggleTimer() {
+      if (timerEndMs !== null) {
+        timerRemaining = Math.max(0, (timerEndMs - Date.now()) / 1000);
+        timerEndMs = null;
+        clearInterval(timerInterval);
+        timerInterval = null;
+        updateTimerUI();
+      } else {
+        startTimer();
+      }
+    }
+
+    function setTimer(sec) {
+      timerDuration = sec;
+      timerRemaining = sec;
+      startTimer();
+    }
+
+    function startPresetTimer(sec) {
+      setTimer(sec);
+    }
+
+    function resetTimer() {
+      timerEndMs = null;
+      clearInterval(timerInterval);
+      timerInterval = null;
+      timerRemaining = timerDuration;
+      updateTimerUI();
+    }
+
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden) tickTimer();
+    });
+
+    // Init
+    (function init() {
+      try {
+        const d = new Date();
+        const opts = { weekday: "short", day: "numeric", month: "short" };
+        document.getElementById("today-pill").textContent = d.toLocaleDateString("tr-TR", opts);
+      } catch (e) {
+        document.getElementById("today-pill").textContent = "Bugün";
+      }
+      try {
+        render();
+        updateTimerUI();
+      } catch (err) {
+        const el = document.getElementById("app-content");
+        if (el) {
+          el.innerHTML = `<div class="card" style="border-color:rgba(244,63,94,0.4);color:#fecdd3;font-size:13px;">Yükleme hatası: ${err && err.message ? err.message : err}</div>`;
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
